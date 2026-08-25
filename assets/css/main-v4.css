@@ -1100,3 +1100,38 @@ details[open] summary::after {
   .site-wordmark { width: 220px; }
   .footer-wordmark img { width: 210px; }
 }
+
+
+/* August 2026 Book page */
+.book-hero { padding: 3.25rem 0 3.5rem; background: var(--cream-warm); }
+.book-hero-grid, .book-copy-grid { display:grid; grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr); gap:4rem; align-items:center; }
+.book-hero-image { max-width:460px; justify-self:center; }
+.book-hero-image img, .book-photo-card img { width:100%; height:auto; display:block; border-radius:var(--radius); box-shadow:var(--shadow); }
+.book-hero-copy h1 { font-size:clamp(2.35rem,5vw,4rem); line-height:1.06; margin:.55rem 0 1rem; }
+.book-subtitle { font-family:var(--font-heading); font-size:1.18rem; color:var(--text-light); margin-bottom:1.5rem; }
+.book-section { padding:4.5rem 0; }
+.book-section-soft { background:var(--cream-warm); }
+.book-copy-grid { grid-template-columns:minmax(0,1.2fr) minmax(250px,.8fr); }
+.book-copy-grid.reverse { grid-template-columns:minmax(250px,.8fr) minmax(0,1.2fr); }
+.book-copy-grid h2, .book-cta h2 { font-size:clamp(1.9rem,3vw,2.6rem); margin:.5rem 0 1.1rem; }
+.book-photo-card { max-width:420px; justify-self:center; }
+.book-cta { padding:4.5rem 0; text-align:center; }
+.book-cta p { max-width:650px; margin:0 auto 1.5rem; }
+@media (max-width:800px) {
+ .book-hero { padding:2.25rem 0 2.75rem; }
+ .book-hero-grid, .book-copy-grid, .book-copy-grid.reverse { grid-template-columns:1fr; gap:2rem; }
+ .book-hero-image { max-width:330px; }
+ .book-photo-card { max-width:340px; }
+ .book-section { padding:3rem 0; }
+ .book-hero-copy h1 { font-size:2.45rem; }
+}
+
+/* Expanded navigation: switch to menu before six links become crowded */
+@media (max-width: 1050px) {
+  .nav-toggle { display:flex; }
+  .nav-links { position:fixed; top:60px; left:0; right:0; background:var(--cream); flex-direction:column; gap:0; padding:0; max-height:0; overflow:hidden; transition:max-height var(--transition); border-bottom:1px solid rgba(92,107,94,.1); z-index:99; }
+  .nav-links.open { max-height:390px; }
+  .nav-links a { padding:1rem 1.25rem; border-bottom:1px solid rgba(92,107,94,.08); width:100%; }
+}
+.archive-clean { padding-bottom:3rem; }
+.archive-clean p { padding:.65rem 0; margin:0; border-bottom:1px solid rgba(92,107,94,.12); }
