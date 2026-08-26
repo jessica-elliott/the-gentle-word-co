@@ -1135,3 +1135,14 @@ details[open] summary::after {
 }
 .archive-clean { padding-bottom:3rem; }
 .archive-clean p { padding:.65rem 0; margin:0; border-bottom:1px solid rgba(92,107,94,.12); }
+
+/* Homepage spacing refinement: add breathing room below blog cards */
+.home-starter-cta {
+  margin-top: 3.25rem;
+}
+
+@media (max-width: 700px) {
+  .home-starter-cta {
+    margin-top: 2.5rem;
+  }
+}
