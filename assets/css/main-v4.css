@@ -1146,3 +1146,12 @@ details[open] summary::after {
     margin-top: 2.5rem;
   }
 }
+
+/* Homepage CTA separation: padding prevents adjacent section margin collapse */
+.home-starter-cta {
+  margin-top: 0;
+  padding-top: 4.5rem !important;
+}
+@media (max-width: 700px) {
+  .home-starter-cta { padding-top: 3.5rem !important; }
+}
